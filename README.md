@@ -23,6 +23,7 @@ Screenshots
 
 <img width="956" height="535" alt="Screenshot 2026-12-19 140255" src="https://github.com/user-attachments/assets/514c201e-0dd5-492f-84c1-116b0ccc4c9d" />
 <img width="944" height="567" alt="Screenshot 2026-12-19 140218" src="https://github.com/user-attachments/assets/83b92567-ba77-4b09-aca2-d708bf82d9e3" />
+<img width="202" height="413" alt="Screenshot 2026-12-19 142542" src="https://github.com/user-attachments/assets/8e3f921a-5a98-417d-93fe-bd9f6ea42973" />
 
 
 Tools & AI Disclosure
